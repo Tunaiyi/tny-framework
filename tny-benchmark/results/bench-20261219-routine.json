@@ -1,0 +1,2861 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.devtest.SmokeBenchmark.noop",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "primaryMetric" : {
+            "score" : 2.6710747978988295E9,
+            "scoreError" : 4.16262393993504E7,
+            "scoreConfidence" : [
+                2.6294485584994793E9,
+                2.7127010372981796E9
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.5187481093407316E9,
+                "50.0" : 2.680891822402628E9,
+                "90.0" : 2.715554713455079E9,
+                "95.0" : 2.7179936524945006E9,
+                "99.0" : 2.7181100781477275E9,
+                "99.9" : 2.7181100781477275E9,
+                "99.99" : 2.7181100781477275E9,
+                "99.999" : 2.7181100781477275E9,
+                "99.9999" : 2.7181100781477275E9,
+                "100.0" : 2.7181100781477275E9
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    2.7135130488021045E9,
+                    2.6644630449018164E9,
+                    2.711417523667832E9,
+                    2.5187481093407316E9,
+                    2.7068994688237953E9,
+                    2.6865500589541492E9,
+                    2.675233585851106E9,
+                    2.6334056120857334E9,
+                    2.697321999815922E9,
+                    2.6640295640371785E9
+                ],
+                [
+                    2.7098453264133773E9,
+                    2.625248372101487E9,
+                    2.7127012704639077E9,
+                    2.6403440414307594E9,
+                    2.715781565083187E9,
+                    2.6611631156143765E9,
+                    2.6896765744403915E9,
+                    2.627740882501681E9,
+                    2.7181100781477275E9,
+                    2.6493027154993286E9
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.MessageQueueBenchmark.addMessage",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "capacity" : "0"
+        },
+        "primaryMetric" : {
+            "score" : 1.6035271336520905E9,
+            "scoreError" : 1.1778234016604295E7,
+            "scoreConfidence" : [
+                1.5917488996354864E9,
+                1.6153053676686947E9
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.5848554391072092E9,
+                "50.0" : 1.6027937191304548E9,
+                "90.0" : 1.6248659337303572E9,
+                "95.0" : 1.6258436982867732E9,
+                "99.0" : 1.6258917260745268E9,
+                "99.9" : 1.6258917260745268E9,
+                "99.99" : 1.6258917260745268E9,
+                "99.999" : 1.6258917260745268E9,
+                "99.9999" : 1.6258917260745268E9,
+                "100.0" : 1.6258917260745268E9
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1.5911362209440835E9,
+                    1.5911880355398333E9,
+                    1.585061354899372E9,
+                    1.5941056446745768E9,
+                    1.5848554391072092E9,
+                    1.6053544773100367E9,
+                    1.586755772932008E9,
+                    1.5969568691614382E9,
+                    1.606168145350399E9,
+                    1.6008376354383E9
+                ],
+                [
+                    1.6047498028226097E9,
+                    1.6249311703194542E9,
+                    1.5916298994378371E9,
+                    1.6258917260745268E9,
+                    1.6164207195083718E9,
+                    1.615941582444048E9,
+                    1.6147423420948012E9,
+                    1.5981275726095016E9,
+                    1.611409457944921E9,
+                    1.624278804428484E9
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.MessageQueueBenchmark.addMessage",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "capacity" : "64"
+        },
+        "primaryMetric" : {
+            "score" : 1.2124824185694261E8,
+            "scoreError" : 669963.6050595539,
+            "scoreConfidence" : [
+                1.2057827825188306E8,
+                1.2191820546200216E8
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.1915291150150585E8,
+                "50.0" : 1.2143674314708695E8,
+                "90.0" : 1.2216938576923484E8,
+                "95.0" : 1.2219521270484129E8,
+                "99.0" : 1.221963484146541E8,
+                "99.9" : 1.221963484146541E8,
+                "99.99" : 1.221963484146541E8,
+                "99.999" : 1.221963484146541E8,
+                "99.9999" : 1.221963484146541E8,
+                "100.0" : 1.221963484146541E8
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1.2145731937360787E8,
+                    1.221963484146541E8,
+                    1.2162302365841639E8,
+                    1.2164086841992521E8,
+                    1.2013483169064677E8,
+                    1.2084541598148972E8,
+                    1.2129366571252741E8,
+                    1.2059487022155279E8,
+                    1.2141616692056601E8,
+                    1.2217363421839775E8
+                ],
+                [
+                    1.2147143896804404E8,
+                    1.2197642952643996E8,
+                    1.2213114972676854E8,
+                    1.2120211410725795E8,
+                    1.2105672676928213E8,
+                    1.2191854303259656E8,
+                    1.2025212443106312E8,
+                    1.1915291150150585E8,
+                    1.2146311015652853E8,
+                    1.209641443075815E8
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.MessageQueueBenchmark.filteredRead",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "capacity" : "0"
+        },
+        "primaryMetric" : {
+            "score" : 2.3113413066957778E8,
+            "scoreError" : 708826.8442068525,
+            "scoreConfidence" : [
+                2.3042530382537094E8,
+                2.3184295751378462E8
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.292738883420411E8,
+                "50.0" : 2.312431711470212E8,
+                "90.0" : 2.3218619948743832E8,
+                "95.0" : 2.3226336228821844E8,
+                "99.0" : 2.3226599992926446E8,
+                "99.9" : 2.3226599992926446E8,
+                "99.99" : 2.3226599992926446E8,
+                "99.999" : 2.3226599992926446E8,
+                "99.9999" : 2.3226599992926446E8,
+                "100.0" : 2.3226599992926446E8
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    2.3046628417976213E8,
+                    2.2937487135570198E8,
+                    2.3129613276811334E8,
+                    2.3089510744703045E8,
+                    2.292738883420411E8,
+                    2.3194277089928517E8,
+                    2.3179039743687394E8,
+                    2.313780068031151E8,
+                    2.3147043102171052E8,
+                    2.3119020952592906E8
+                ],
+                [
+                    2.3074308881202242E8,
+                    2.3169787190417957E8,
+                    2.3086641175391528E8,
+                    2.306897464077763E8,
+                    2.3085792259967878E8,
+                    2.317997959264129E8,
+                    2.306922526726166E8,
+                    2.3221324710834423E8,
+                    2.3226599992926446E8,
+                    2.3177817649778292E8
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.MessageQueueBenchmark.filteredRead",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "capacity" : "64"
+        },
+        "primaryMetric" : {
+            "score" : 2.903534829504463E7,
+            "scoreError" : 225429.2816971943,
+            "scoreConfidence" : [
+                2.8809919013347436E7,
+                2.9260777576741826E7
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.828657866938783E7,
+                "50.0" : 2.9111270277092703E7,
+                "90.0" : 2.9273156298263703E7,
+                "95.0" : 2.92841523205073E7,
+                "99.0" : 2.9284719050202556E7,
+                "99.9" : 2.9284719050202556E7,
+                "99.99" : 2.9284719050202556E7,
+                "99.999" : 2.9284719050202556E7,
+                "99.9999" : 2.9284719050202556E7,
+                "100.0" : 2.9284719050202556E7
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    2.9135426285083394E7,
+                    2.871540301048853E7,
+                    2.8932040443478465E7,
+                    2.9206585630241975E7,
+                    2.9182074893134832E7,
+                    2.908502599896629E7,
+                    2.926278444944078E7,
+                    2.9087114269102007E7,
+                    2.8642067123191595E7,
+                    2.9032990685778107E7
+                ],
+                [
+                    2.9012673336542092E7,
+                    2.898869109990445E7,
+                    2.9155855545363124E7,
+                    2.8746242451618742E7,
+                    2.9241059097947873E7,
+                    2.9271102875960164E7,
+                    2.828657866938783E7,
+                    2.9165146528762262E7,
+                    2.9273384456297427E7,
+                    2.9284719050202556E7
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.MessageQueueBenchmark.snapshotRead",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "capacity" : "0"
+        },
+        "primaryMetric" : {
+            "score" : 2.3124172283952618E8,
+            "scoreError" : 632420.3523926553,
+            "scoreConfidence" : [
+                2.3060930248713353E8,
+                2.3187414319191882E8
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.296411634435864E8,
+                "50.0" : 2.314829718384741E8,
+                "90.0" : 2.3215017697469205E8,
+                "95.0" : 2.3222982732870382E8,
+                "99.0" : 2.3223340570568365E8,
+                "99.9" : 2.3223340570568365E8,
+                "99.99" : 2.3223340570568365E8,
+                "99.999" : 2.3223340570568365E8,
+                "99.9999" : 2.3223340570568365E8,
+                "100.0" : 2.3223340570568365E8
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    2.3216183816608703E8,
+                    2.3173740350940356E8,
+                    2.3165292511758205E8,
+                    2.315296057246973E8,
+                    2.317380144822589E8,
+                    2.312435314618071E8,
+                    2.3040896991661155E8,
+                    2.3133053860566714E8,
+                    2.3153997794225875E8,
+                    2.3164428882650846E8
+                ],
+                [
+                    2.310254517835079E8,
+                    2.3204522625213724E8,
+                    2.296411634435864E8,
+                    2.3045294280813244E8,
+                    2.2980614440828475E8,
+                    2.314811514015832E8,
+                    2.3148479227536497E8,
+                    2.305446599598455E8,
+                    2.3113242499951577E8,
+                    2.3223340570568365E8
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.MessageQueueBenchmark.snapshotRead",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "capacity" : "64"
+        },
+        "primaryMetric" : {
+            "score" : 1.470796540390392E8,
+            "scoreError" : 1.271214403215035E7,
+            "scoreConfidence" : [
+                1.3436751000688884E8,
+                1.5979179807118955E8
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.3066506559198296E8,
+                "50.0" : 1.4717860645149064E8,
+                "90.0" : 1.6229318677631623E8,
+                "95.0" : 1.6248546903079417E8,
+                "99.0" : 1.6249517481212747E8,
+                "99.9" : 1.6249517481212747E8,
+                "99.99" : 1.6249517481212747E8,
+                "99.999" : 1.6249517481212747E8,
+                "99.9999" : 1.6249517481212747E8,
+                "100.0" : 1.6249517481212747E8
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1.3390004646719742E8,
+                    1.3390824349916007E8,
+                    1.3208441840145633E8,
+                    1.3340537096058278E8,
+                    1.328320432220516E8,
+                    1.339356946315205E8,
+                    1.3066506559198296E8,
+                    1.3068553992570926E8,
+                    1.3401886140371573E8,
+                    1.3305759177350935E8
+                ],
+                [
+                    1.6230105918546155E8,
+                    1.6033835149926558E8,
+                    1.6249517481212747E8,
+                    1.6047091620691785E8,
+                    1.619366331828151E8,
+                    1.6037147984218058E8,
+                    1.612847475032638E8,
+                    1.610291640142264E8,
+                    1.606503435636305E8,
+                    1.622223350940082E8
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PacketCodecBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "verify" : "false"
+        },
+        "primaryMetric" : {
+            "score" : 3610572.436073127,
+            "scoreError" : 108529.29310585093,
+            "scoreConfidence" : [
+                3502043.1429672763,
+                3719101.729178978
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3099836.82629087,
+                "50.0" : 3632967.335856176,
+                "90.0" : 3683250.0528470804,
+                "95.0" : 3691138.840354478,
+                "99.0" : 3691540.605054902,
+                "99.9" : 3691540.605054902,
+                "99.99" : 3691540.605054902,
+                "99.999" : 3691540.605054902,
+                "99.9999" : 3691540.605054902,
+                "100.0" : 3691540.605054902
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    3579626.305563982,
+                    3622835.665943806,
+                    3588642.461524772,
+                    3634140.9109035106,
+                    3583582.0989481816,
+                    3603712.7044836716,
+                    3636811.5036600856,
+                    3623360.365155687,
+                    3631793.7608088413,
+                    3627287.21232754
+                ],
+                [
+                    3676715.3848544434,
+                    3683505.3110464257,
+                    3637882.5783710233,
+                    3653946.6919222297,
+                    3099836.82629087,
+                    3691540.605054902,
+                    3667006.7353084334,
+                    3611186.544282993,
+                    3677082.325958164,
+                    3680952.729052974
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PacketCodecBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "verify" : "true"
+        },
+        "primaryMetric" : {
+            "score" : 1159400.169475717,
+            "scoreError" : 2779.141421761708,
+            "scoreConfidence" : [
+                1156621.0280539554,
+                1162179.3108974786
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1152610.413754664,
+                "50.0" : 1160137.2274812302,
+                "90.0" : 1163055.8650482437,
+                "95.0" : 1163576.013320204,
+                "99.0" : 1163602.8833586613,
+                "99.9" : 1163602.8833586613,
+                "99.99" : 1163602.8833586613,
+                "99.999" : 1163602.8833586613,
+                "99.9999" : 1163602.8833586613,
+                "100.0" : 1163602.8833586613
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1158659.0142854487,
+                    1161317.5414942221,
+                    1162969.3071767935,
+                    1163602.8833586613,
+                    1162613.8983536598,
+                    1152610.413754664,
+                    1158461.9606407057,
+                    1160381.6592938595,
+                    1161767.2264949763,
+                    1163065.4825895159
+                ],
+                [
+                    1161219.9190564882,
+                    1157139.0875389962,
+                    1157772.8733808068,
+                    1157574.3357643369,
+                    1152943.2525237838,
+                    1161235.0163478095,
+                    1154789.5362199945,
+                    1159282.8881478736,
+                    1159892.795668601,
+                    1160704.2974231443
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc64_xortile",
+            "benchKey" : "bench-key",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 883049.7252238527,
+            "scoreError" : 22618.32800259184,
+            "scoreConfidence" : [
+                860431.3972212608,
+                905668.0532264445
+            ],
+            "scorePercentiles" : {
+                "0.0" : 797258.5506677211,
+                "50.0" : 894099.2744488004,
+                "90.0" : 900697.0180127353,
+                "95.0" : 902858.7238740718,
+                "99.0" : 902967.5188498949,
+                "99.9" : 902967.5188498949,
+                "99.99" : 902967.5188498949,
+                "99.999" : 902967.5188498949,
+                "99.9999" : 902967.5188498949,
+                "100.0" : 902967.5188498949
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    868111.2741126919,
+                    891543.0595093484,
+                    893824.9885568735,
+                    854303.6506020633,
+                    894373.5603407271,
+                    896087.1362657215,
+                    897302.9740251269,
+                    896297.796777762,
+                    892728.899806658,
+                    797258.5506677211
+                ],
+                [
+                    879103.5480130017,
+                    899845.6061264456,
+                    899786.3691797918,
+                    900791.6193334342,
+                    902967.5188498949,
+                    892078.6353577452,
+                    894563.8429568014,
+                    899583.2554570166,
+                    865139.6793425119,
+                    845302.5391957151
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc64_xortile",
+            "benchKey" : "bench-key",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 132986.8559877873,
+            "scoreError" : 3481.2304112489546,
+            "scoreConfidence" : [
+                129505.62557653835,
+                136468.08639903626
+            ],
+            "scorePercentiles" : {
+                "0.0" : 125628.39318069573,
+                "50.0" : 133147.18336380686,
+                "90.0" : 137094.42908896643,
+                "95.0" : 137127.5936310199,
+                "99.0" : 137129.17578758067,
+                "99.9" : 137129.17578758067,
+                "99.99" : 137129.17578758067,
+                "99.999" : 137129.17578758067,
+                "99.9999" : 137129.17578758067,
+                "100.0" : 137129.17578758067
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    135710.4720425624,
+                    136421.98880183903,
+                    136785.62877228844,
+                    136570.64121841293,
+                    137066.49698237286,
+                    136979.39905569024,
+                    136927.55902922378,
+                    137129.17578758067,
+                    137097.5326563657,
+                    136871.18744679447
+                ],
+                [
+                    128880.39083148746,
+                    130174.08934440145,
+                    130583.89468505132,
+                    129869.55593892337,
+                    128954.22257982158,
+                    129508.41029560225,
+                    125628.39318069573,
+                    129949.08937690935,
+                    130463.93752877701,
+                    128165.05420094573
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc64_xortile",
+            "benchKey" : "0123456789abcdef",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1036825.2061142517,
+            "scoreError" : 12984.765586305824,
+            "scoreConfidence" : [
+                1023840.4405279459,
+                1049809.9717005575
+            ],
+            "scorePercentiles" : {
+                "0.0" : 986319.7746519599,
+                "50.0" : 1038693.7727412158,
+                "90.0" : 1049118.8768272619,
+                "95.0" : 1050060.6414420728,
+                "99.0" : 1050109.5421697174,
+                "99.9" : 1050109.5421697174,
+                "99.99" : 1050109.5421697174,
+                "99.999" : 1050109.5421697174,
+                "99.9999" : 1050109.5421697174,
+                "100.0" : 1050109.5421697174
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1025781.4823554447,
+                    1025746.6105761782,
+                    1033317.9318868836,
+                    1032527.4172003602,
+                    1030972.9250202826,
+                    1030007.1075833817,
+                    1029848.4547446398,
+                    1032343.9373507061,
+                    1031246.34719575,
+                    986319.7746519599
+                ],
+                [
+                    1049005.0197211634,
+                    1048531.0669261001,
+                    1047874.5102829835,
+                    1050109.5421697174,
+                    1045535.2769303187,
+                    1047785.1402094126,
+                    1048295.2755894253,
+                    1048055.160677946,
+                    1049131.5276168284,
+                    1044069.613595548
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc64_xortile",
+            "benchKey" : "0123456789abcdef",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 137657.24962887762,
+            "scoreError" : 1076.4239277012398,
+            "scoreConfidence" : [
+                136580.82570117636,
+                138733.67355657887
+            ],
+            "scorePercentiles" : {
+                "0.0" : 135520.9702993512,
+                "50.0" : 137120.04667804527,
+                "90.0" : 139246.02558786044,
+                "95.0" : 139487.80830693923,
+                "99.0" : 139499.8008300502,
+                "99.9" : 139499.8008300502,
+                "99.99" : 139499.8008300502,
+                "99.999" : 139499.8008300502,
+                "99.9999" : 139499.8008300502,
+                "100.0" : 139499.8008300502
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    135520.9702993512,
+                    138470.7120345909,
+                    138732.93418430013,
+                    138885.50375977837,
+                    138786.3335157148,
+                    138415.659094676,
+                    139120.70256812667,
+                    139099.22730738184,
+                    139499.8008300502,
+                    139259.95036783087
+                ],
+                [
+                    136217.26707091302,
+                    136716.3362493566,
+                    136337.88679165067,
+                    136731.23791254094,
+                    136847.3790402866,
+                    137101.06501741515,
+                    137139.0283386754,
+                    136877.42209102344,
+                    136766.78078876514,
+                    136618.7953151241
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xortile",
+            "benchKey" : "bench-key",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1124476.363527768,
+            "scoreError" : 18283.272680307928,
+            "scoreConfidence" : [
+                1106193.09084746,
+                1142759.636208076
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1048708.1121360713,
+                "50.0" : 1124698.2842775576,
+                "90.0" : 1143228.4706100367,
+                "95.0" : 1143373.2330335365,
+                "99.0" : 1143376.6253929816,
+                "99.9" : 1143376.6253929816,
+                "99.99" : 1143376.6253929816,
+                "99.999" : 1143376.6253929816,
+                "99.9999" : 1143376.6253929816,
+                "100.0" : 1143376.6253929816
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1136276.8373678683,
+                    1125869.9314318341,
+                    1142505.7022636645,
+                    1134754.2393441482,
+                    1138575.8994802549,
+                    1141559.6600425001,
+                    1143376.6253929816,
+                    1135483.8846950803,
+                    1136677.4518302784,
+                    1143308.778204078
+                ],
+                [
+                    1048708.1121360713,
+                    1120507.7239082542,
+                    1111222.7715399899,
+                    1122912.0250942498,
+                    1123526.6371232811,
+                    1117442.432787211,
+                    1106333.3095765375,
+                    1118048.7210244716,
+                    1122159.9299423702,
+                    1120276.5973702383
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xortile",
+            "benchKey" : "bench-key",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 246176.3807796257,
+            "scoreError" : 2382.6798399120826,
+            "scoreConfidence" : [
+                243793.70093971363,
+                248559.06061953778
+            ],
+            "scorePercentiles" : {
+                "0.0" : 240716.44568471742,
+                "50.0" : 245602.35011026644,
+                "90.0" : 250433.52567455504,
+                "95.0" : 250982.7561368255,
+                "99.0" : 251009.10101041629,
+                "99.9" : 251009.10101041629,
+                "99.99" : 251009.10101041629,
+                "99.999" : 251009.10101041629,
+                "99.9999" : 251009.10101041629,
+                "100.0" : 251009.10101041629
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    245999.65381847392,
+                    246263.35212861825,
+                    246859.7973573654,
+                    243871.09496688057,
+                    245225.5062415384,
+                    245200.08882771514,
+                    240716.44568471742,
+                    249995.42489814473,
+                    249521.0803056054,
+                    251009.10101041629
+                ],
+                [
+                    245439.734226907,
+                    245764.9659936259,
+                    245402.25398566268,
+                    243188.1636345068,
+                    245114.48402591224,
+                    244198.6536905308,
+                    242561.75141514937,
+                    248215.6511687629,
+                    248498.20867337988,
+                    250482.20353860062
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xortile",
+            "benchKey" : "0123456789abcdef",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1343521.1368878172,
+            "scoreError" : 19942.74747883774,
+            "scoreConfidence" : [
+                1323578.3894089793,
+                1363463.884366655
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1267450.9983717669,
+                "50.0" : 1347396.7819467,
+                "90.0" : 1362268.428329722,
+                "95.0" : 1362801.0437274752,
+                "99.0" : 1362823.867616371,
+                "99.9" : 1362823.867616371,
+                "99.99" : 1362823.867616371,
+                "99.999" : 1362823.867616371,
+                "99.9999" : 1362823.867616371,
+                "100.0" : 1362823.867616371
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1353243.8512376384,
+                    1359506.0740460886,
+                    1362823.867616371,
+                    1356120.6570097771,
+                    1362367.3898384562,
+                    1358592.7115702392,
+                    1361151.9659372745,
+                    1361377.774751114,
+                    1350245.135153527,
+                    1356963.3265064657
+                ],
+                [
+                    1267450.9983717669,
+                    1344548.4287398732,
+                    1344162.0881497937,
+                    1344451.2898546283,
+                    1324843.4320410867,
+                    1340669.9524667473,
+                    1305351.6755024798,
+                    1334653.807182458,
+                    1339038.1493091576,
+                    1342860.1624714024
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xortile",
+            "benchKey" : "0123456789abcdef",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 256846.98733183733,
+            "scoreError" : 1817.664872848402,
+            "scoreConfidence" : [
+                255029.32245898893,
+                258664.65220468573
+            ],
+            "scorePercentiles" : {
+                "0.0" : 250885.06534180278,
+                "50.0" : 257183.28443832358,
+                "90.0" : 259496.58842507677,
+                "95.0" : 259740.37730746178,
+                "99.0" : 259749.4951723672,
+                "99.9" : 259749.4951723672,
+                "99.99" : 259749.4951723672,
+                "99.999" : 259749.4951723672,
+                "99.9999" : 259749.4951723672,
+                "100.0" : 259749.4951723672
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    256752.9538267732,
+                    259749.4951723672,
+                    256860.80970141938,
+                    257392.71812666493,
+                    258861.6433824386,
+                    255526.9108711028,
+                    254725.1149368604,
+                    257348.45654233315,
+                    257018.112334314,
+                    257915.6294029753
+                ],
+                [
+                    258231.16319599294,
+                    256844.955354678,
+                    257930.23562182987,
+                    258718.3480606741,
+                    259567.1378742588,
+                    257697.48923705297,
+                    250885.06534180278,
+                    255063.07395821981,
+                    253933.97283962453,
+                    255916.4608553642
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xortile",
+            "benchKey" : "bench-key",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1391746.9173217888,
+            "scoreError" : 5935.341797057635,
+            "scoreConfidence" : [
+                1385811.5755247313,
+                1397682.2591188464
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1374501.7221286045,
+                "50.0" : 1393623.070082428,
+                "90.0" : 1398427.3028276192,
+                "95.0" : 1400325.8337006485,
+                "99.0" : 1400424.7821356365,
+                "99.9" : 1400424.7821356365,
+                "99.99" : 1400424.7821356365,
+                "99.999" : 1400424.7821356365,
+                "99.9999" : 1400424.7821356365,
+                "100.0" : 1400424.7821356365
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1398445.8134358746,
+                    1389864.259616528,
+                    1400424.7821356365,
+                    1396778.98823278,
+                    1395753.6046594433,
+                    1398260.7073533216,
+                    1381892.3477123077,
+                    1394085.2318579867,
+                    1380684.367165887,
+                    1393160.908306869
+                ],
+                [
+                    1396293.6218213085,
+                    1395983.0907424144,
+                    1397536.008423957,
+                    1392343.7207990063,
+                    1390029.599493114,
+                    1390545.5604224727,
+                    1395627.2895950973,
+                    1384649.1232850254,
+                    1374501.7221286045,
+                    1388077.5992481438
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xortile",
+            "benchKey" : "bench-key",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 389994.0315902981,
+            "scoreError" : 6743.662510152457,
+            "scoreConfidence" : [
+                383250.36908014567,
+                396737.69410045055
+            ],
+            "scorePercentiles" : {
+                "0.0" : 373437.7163228917,
+                "50.0" : 387146.5434419223,
+                "90.0" : 400350.9692578113,
+                "95.0" : 400931.4233991923,
+                "99.0" : 400961.9523336352,
+                "99.9" : 400961.9523336352,
+                "99.99" : 400961.9523336352,
+                "99.999" : 400961.9523336352,
+                "99.9999" : 400961.9523336352,
+                "100.0" : 400961.9523336352
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    381510.8203835853,
+                    382408.28769439936,
+                    383018.5933716022,
+                    373437.7163228917,
+                    385766.5141381673,
+                    386089.08261346945,
+                    386360.1688975678,
+                    387299.6394508894,
+                    386026.9525887955,
+                    384642.3222376012
+                ],
+                [
+                    393733.2182581751,
+                    393320.68180602806,
+                    391990.3194130525,
+                    386993.44743295526,
+                    400961.9523336352,
+                    400075.32187059865,
+                    397457.9679697549,
+                    400347.32977511926,
+                    400351.3736447771,
+                    398088.92160289764
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xortile",
+            "benchKey" : "0123456789abcdef",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1735496.401581512,
+            "scoreError" : 9835.555382426694,
+            "scoreConfidence" : [
+                1725660.8461990855,
+                1745331.9569639387
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1708507.5437038254,
+                "50.0" : 1736380.0685536736,
+                "90.0" : 1750975.382519185,
+                "95.0" : 1753474.6709094334,
+                "99.0" : 1753593.1091500518,
+                "99.9" : 1753593.1091500518,
+                "99.99" : 1753593.1091500518,
+                "99.999" : 1753593.1091500518,
+                "99.9999" : 1753593.1091500518,
+                "100.0" : 1753593.1091500518
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1751224.3443376848,
+                    1748734.7261526878,
+                    1737268.1733423695,
+                    1726582.1277810417,
+                    1753593.1091500518,
+                    1746477.9568510007,
+                    1731712.611256345,
+                    1742736.2062753337,
+                    1732430.9743365354,
+                    1744695.7501697992
+                ],
+                [
+                    1728516.433896326,
+                    1729484.4351540154,
+                    1735941.7886648746,
+                    1733968.0035444421,
+                    1738828.218372329,
+                    1708507.5437038254,
+                    1713604.4171644684,
+                    1731832.9808126013,
+                    1736818.3484424725,
+                    1736969.8822220347
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xortile",
+            "benchKey" : "0123456789abcdef",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 415402.24586716824,
+            "scoreError" : 7362.076485043129,
+            "scoreConfidence" : [
+                408040.16938212514,
+                422764.32235221134
+            ],
+            "scorePercentiles" : {
+                "0.0" : 401351.5251921879,
+                "50.0" : 411210.5680937957,
+                "90.0" : 429592.6899162458,
+                "95.0" : 432378.3409345687,
+                "99.0" : 432485.572102362,
+                "99.9" : 432485.572102362,
+                "99.99" : 432485.572102362,
+                "99.999" : 432485.572102362,
+                "99.9999" : 432485.572102362,
+                "100.0" : 432485.572102362
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    404050.2109912254,
+                    410698.9102317451,
+                    407161.66867750126,
+                    401351.5251921879,
+                    410921.35371889453,
+                    411083.282514224,
+                    410932.9677344316,
+                    410524.3709993235,
+                    408654.05112678645,
+                    409598.6071776349
+                ],
+                [
+                    432485.572102362,
+                    430340.94874649646,
+                    411337.8536733673,
+                    421634.99534312065,
+                    418180.073015215,
+                    420992.7216870996,
+                    422858.3604439898,
+                    422024.521698543,
+                    422580.257254555,
+                    420632.6650146623
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xorprod",
+            "benchKey" : "bench-key",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1364143.0270288559,
+            "scoreError" : 6903.105522993797,
+            "scoreConfidence" : [
+                1357239.9215058621,
+                1371046.1325518496
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1350890.4248252937,
+                "50.0" : 1361875.8473201408,
+                "90.0" : 1374717.907113845,
+                "95.0" : 1375853.9637712874,
+                "99.0" : 1375905.359004443,
+                "99.9" : 1375905.359004443,
+                "99.99" : 1375905.359004443,
+                "99.999" : 1375905.359004443,
+                "99.9999" : 1375905.359004443,
+                "100.0" : 1375905.359004443
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1374877.4543413308,
+                    1372911.4265419478,
+                    1375905.359004443,
+                    1370329.4812114832,
+                    1371002.959448109,
+                    1366593.6773695957,
+                    1356748.6038395783,
+                    1373281.9820664718,
+                    1371099.242727088,
+                    1371627.0932217652
+                ],
+                [
+                    1360107.5090863067,
+                    1358776.8496915323,
+                    1350890.4248252937,
+                    1355321.487583657,
+                    1361335.3352448528,
+                    1361274.044186224,
+                    1359121.4404135284,
+                    1352159.1296007074,
+                    1362416.3593954286,
+                    1357080.680777778
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xorprod",
+            "benchKey" : "bench-key",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 211697.91717663337,
+            "scoreError" : 2271.7305126371934,
+            "scoreConfidence" : [
+                209426.1866639962,
+                213969.64768927055
+            ],
+            "scorePercentiles" : {
+                "0.0" : 204256.67254044957,
+                "50.0" : 212737.50909957703,
+                "90.0" : 214052.52789882405,
+                "95.0" : 214236.49310725206,
+                "99.0" : 214244.08399585533,
+                "99.9" : 214244.08399585533,
+                "99.99" : 214244.08399585533,
+                "99.999" : 214244.08399585533,
+                "99.9999" : 214244.08399585533,
+                "100.0" : 214244.08399585533
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    212193.89035965488,
+                    214092.26622379004,
+                    210722.16672669232,
+                    212390.67219340414,
+                    213505.4293087534,
+                    213694.8829741301,
+                    213459.99517601027,
+                    209655.9476407188,
+                    206193.48554128938,
+                    214244.08399585533
+                ],
+                [
+                    212751.62439025988,
+                    212723.39380889415,
+                    213077.03439891778,
+                    213292.50505632727,
+                    212884.82240492816,
+                    213202.28276913706,
+                    210066.91536091888,
+                    204256.67254044957,
+                    209968.14213506694,
+                    211582.13052746918
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xorprod",
+            "benchKey" : "0123456789abcdef",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1247040.028106101,
+            "scoreError" : 8855.323932722173,
+            "scoreConfidence" : [
+                1238184.7041733789,
+                1255895.3520388233
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1225721.6424398902,
+                "50.0" : 1245265.3584688623,
+                "90.0" : 1261286.8765442239,
+                "95.0" : 1263663.6554141978,
+                "99.0" : 1263770.0170108583,
+                "99.9" : 1263770.0170108583,
+                "99.99" : 1263770.0170108583,
+                "99.999" : 1263770.0170108583,
+                "99.9999" : 1263770.0170108583,
+                "100.0" : 1263770.0170108583
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1263770.0170108583,
+                    1248304.9613856033,
+                    1256952.0982512198,
+                    1248618.7479561826,
+                    1256634.2892329674,
+                    1256382.3936435438,
+                    1254265.2325044281,
+                    1261642.7850776478,
+                    1258083.6997434094,
+                    1254146.6240459557
+                ],
+                [
+                    1239765.4778778907,
+                    1239016.6678767963,
+                    1239441.0460475755,
+                    1225721.6424398902,
+                    1241321.356866968,
+                    1236463.5093574738,
+                    1238326.0962402315,
+                    1242225.7555521212,
+                    1240099.4207661045,
+                    1239618.7402451544
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_xorprod",
+            "benchKey" : "0123456789abcdef",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 230615.09466449716,
+            "scoreError" : 3671.062964736947,
+            "scoreConfidence" : [
+                226944.0316997602,
+                234286.1576292341
+            ],
+            "scorePercentiles" : {
+                "0.0" : 221982.7976905357,
+                "50.0" : 230573.64651370476,
+                "90.0" : 235826.3983657074,
+                "95.0" : 236245.02573134823,
+                "99.0" : 236265.92195145265,
+                "99.9" : 236265.92195145265,
+                "99.99" : 236265.92195145265,
+                "99.999" : 236265.92195145265,
+                "99.9999" : 236265.92195145265,
+                "100.0" : 236265.92195145265
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    229649.25031751685,
+                    224797.66567817878,
+                    229875.18806726052,
+                    229534.55440584867,
+                    227994.01903272374,
+                    229079.85734705592,
+                    221982.7976905357,
+                    226026.65688348998,
+                    225597.72982532138,
+                    226313.12893011252
+                ],
+                [
+                    235258.07809867788,
+                    235847.99754936452,
+                    235632.0057127932,
+                    236265.92195145265,
+                    233658.69832056807,
+                    235306.32128430906,
+                    231272.104960149,
+                    234041.94525867124,
+                    231448.39016756124,
+                    232719.5818083517
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xorprod",
+            "benchKey" : "bench-key",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1726881.8748192643,
+            "scoreError" : 20571.96879099694,
+            "scoreConfidence" : [
+                1706309.9060282672,
+                1747453.8436102613
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1682813.4226653178,
+                "50.0" : 1724365.1992687657,
+                "90.0" : 1754102.7812240063,
+                "95.0" : 1755071.7721885084,
+                "99.0" : 1755120.7053468893,
+                "99.9" : 1755120.7053468893,
+                "99.99" : 1755120.7053468893,
+                "99.999" : 1755120.7053468893,
+                "99.9999" : 1755120.7053468893,
+                "100.0" : 1755120.7053468893
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1750227.4902148934,
+                    1748362.843957499,
+                    1748999.859378574,
+                    1732908.3687321795,
+                    1753749.4326266225,
+                    1749737.5824576705,
+                    1750599.8411834103,
+                    1755120.7053468893,
+                    1754142.042179271,
+                    1737305.8319073801
+                ],
+                [
+                    1682813.4226653178,
+                    1709746.2922632403,
+                    1706819.062905163,
+                    1714774.6065998108,
+                    1709534.1559270069,
+                    1715822.0298053517,
+                    1709295.91071087,
+                    1687492.556818618,
+                    1705444.3247495813,
+                    1714741.1359559349
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xorprod",
+            "benchKey" : "bench-key",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 312084.2689292896,
+            "scoreError" : 6362.357942138279,
+            "scoreConfidence" : [
+                305721.9109871513,
+                318446.62687142787
+            ],
+            "scorePercentiles" : {
+                "0.0" : 296271.4847520368,
+                "50.0" : 311695.3674636929,
+                "90.0" : 323005.8898578577,
+                "95.0" : 324028.83469726687,
+                "99.0" : 324074.6465490864,
+                "99.9" : 324074.6465490864,
+                "99.99" : 324074.6465490864,
+                "99.999" : 324074.6465490864,
+                "99.9999" : 324074.6465490864,
+                "100.0" : 324074.6465490864
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    317989.9392766394,
+                    317182.58444171294,
+                    317589.7255135783,
+                    317251.2525045537,
+                    311142.54137546715,
+                    324074.6465490864,
+                    323158.40951269574,
+                    316155.26940313616,
+                    305360.25192155293,
+                    321633.2129643158
+                ],
+                [
+                    313449.8814308979,
+                    310543.5058477468,
+                    310372.8411839159,
+                    312248.1935519186,
+                    296271.4847520368,
+                    306645.5226752047,
+                    306348.9077349307,
+                    305440.3308788106,
+                    304806.99295252236,
+                    304019.8841150688
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xorprod",
+            "benchKey" : "0123456789abcdef",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 1585028.9292927901,
+            "scoreError" : 6925.009365758483,
+            "scoreConfidence" : [
+                1578103.9199270317,
+                1591953.9386585485
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1564784.9917710393,
+                "50.0" : 1584950.686660014,
+                "90.0" : 1596008.16240141,
+                "95.0" : 1597988.6123769134,
+                "99.0" : 1598079.3910691242,
+                "99.9" : 1598079.3910691242,
+                "99.99" : 1598079.3910691242,
+                "99.999" : 1598079.3910691242,
+                "99.9999" : 1598079.3910691242,
+                "100.0" : 1598079.3910691242
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1588635.781355019,
+                    1581225.8233768367,
+                    1584080.2065641885,
+                    1589117.6234546371,
+                    1585821.1667558397,
+                    1587719.840949695,
+                    1577434.022465946,
+                    1580516.149630837,
+                    1576181.414647016,
+                    1582079.6716745242
+                ],
+                [
+                    1593707.2689899092,
+                    1564784.9917710393,
+                    1590577.948786325,
+                    1581226.4389747996,
+                    1596263.8172249102,
+                    1598079.3910691242,
+                    1591858.1641804285,
+                    1579152.840798276,
+                    1592389.6741734943,
+                    1579726.3490129588
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_crc32_xorprod",
+            "benchKey" : "0123456789abcdef",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 351102.0575030077,
+            "scoreError" : 6969.273626024688,
+            "scoreConfidence" : [
+                344132.78387698304,
+                358071.33112903236
+            ],
+            "scorePercentiles" : {
+                "0.0" : 335652.12446959934,
+                "50.0" : 351817.35443870677,
+                "90.0" : 361547.28126480855,
+                "95.0" : 362287.4910969696,
+                "99.0" : 362322.3187259786,
+                "99.9" : 362322.3187259786,
+                "99.99" : 362322.3187259786,
+                "99.999" : 362322.3187259786,
+                "99.9999" : 362322.3187259786,
+                "100.0" : 362322.3187259786
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    341735.71702007216,
+                    342186.1326864025,
+                    342206.7089580553,
+                    335652.12446959934,
+                    351023.38006664126,
+                    361625.76614579826,
+                    355010.2224968397,
+                    362322.3187259786,
+                    360840.91733590123,
+                    359552.33098927204
+                ],
+                [
+                    357408.48445492657,
+                    357222.3889082505,
+                    356993.3793233482,
+                    342274.44326906186,
+                    340456.9502359706,
+                    353826.48693672405,
+                    351683.9705201461,
+                    348573.7110380888,
+                    349494.97812181053,
+                    351950.73835726746
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_chacha",
+            "benchKey" : "bench-key",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 796850.4617645405,
+            "scoreError" : 11361.878019601492,
+            "scoreConfidence" : [
+                785488.5837449391,
+                808212.339784142
+            ],
+            "scorePercentiles" : {
+                "0.0" : 752975.2754978026,
+                "50.0" : 800763.0152425374,
+                "90.0" : 804626.8177657266,
+                "95.0" : 805726.7957045621,
+                "99.0" : 805782.0653700593,
+                "99.9" : 805782.0653700593,
+                "99.99" : 805782.0653700593,
+                "99.999" : 805782.0653700593,
+                "99.9999" : 805782.0653700593,
+                "100.0" : 805782.0653700593
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    767345.800133841,
+                    802735.2412372765,
+                    800930.5888811542,
+                    799486.5654573943,
+                    792940.5763754155,
+                    804178.1291162395,
+                    803316.3959573517,
+                    804676.6720601141,
+                    803494.9335444713,
+                    805782.0653700593
+                ],
+                [
+                    752975.2754978026,
+                    799395.0967000468,
+                    798766.4818275827,
+                    799776.4528938562,
+                    797003.7885600956,
+                    801543.6813503631,
+                    800882.8666678289,
+                    801985.796000116,
+                    800643.1638172459,
+                    799149.6638425526
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_chacha",
+            "benchKey" : "bench-key",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 302008.62279689265,
+            "scoreError" : 4660.778022251025,
+            "scoreConfidence" : [
+                297347.8447746416,
+                306669.4008191437
+            ],
+            "scorePercentiles" : {
+                "0.0" : 294028.8489299583,
+                "50.0" : 302130.2869237929,
+                "90.0" : 308045.8819832458,
+                "95.0" : 308287.1355373693,
+                "99.0" : 308297.29023955326,
+                "99.9" : 308297.29023955326,
+                "99.99" : 308297.29023955326,
+                "99.999" : 308297.29023955326,
+                "99.9999" : 308297.29023955326,
+                "100.0" : 308297.29023955326
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    302036.5525212106,
+                    302224.0213263752,
+                    300319.0582572745,
+                    301183.0485264213,
+                    294100.97627297963,
+                    306850.6106633172,
+                    308094.1961958738,
+                    306591.30962093646,
+                    306183.6486651063,
+                    307478.16696390224
+                ],
+                [
+                    295787.6470990823,
+                    295080.58316379733,
+                    295477.5957307146,
+                    294028.8489299583,
+                    295856.68092970573,
+                    299605.9416514132,
+                    305925.76448017795,
+                    307439.46063045954,
+                    308297.29023955326,
+                    307611.0540695935
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_chacha",
+            "benchKey" : "0123456789abcdef",
+            "size" : "42"
+        },
+        "primaryMetric" : {
+            "score" : 801345.2840195155,
+            "scoreError" : 10113.46001494769,
+            "scoreConfidence" : [
+                791231.8240045678,
+                811458.7440344632
+            ],
+            "scorePercentiles" : {
+                "0.0" : 770538.4077941482,
+                "50.0" : 806242.8826558358,
+                "90.0" : 809295.5913398296,
+                "95.0" : 809400.2189793321,
+                "99.0" : 809404.8889735024,
+                "99.9" : 809404.8889735024,
+                "99.99" : 809404.8889735024,
+                "99.999" : 809404.8889735024,
+                "99.9999" : 809404.8889735024,
+                "100.0" : 809404.8889735024
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    772400.5342953583,
+                    785003.59361409,
+                    805257.1341672707,
+                    807264.9009945901,
+                    799339.2185848749,
+                    809311.4890900961,
+                    809404.8889735024,
+                    804552.0786438723,
+                    807204.0320999025,
+                    809152.5115874308
+                ],
+                [
+                    770538.4077941482,
+                    799330.0232268606,
+                    808680.7364199938,
+                    805851.1900307571,
+                    801998.01900849,
+                    801433.5261747149,
+                    807664.5353305317,
+                    806634.5752809145,
+                    807093.1618266513,
+                    808791.1232462575
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.PipelineCryptoMatrixBenchmark.encodeThenDecode",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "algo" : "prod_siphash24_chacha",
+            "benchKey" : "0123456789abcdef",
+            "size" : "994"
+        },
+        "primaryMetric" : {
+            "score" : 302638.7339438101,
+            "scoreError" : 3604.6915941594234,
+            "scoreConfidence" : [
+                299034.0423496507,
+                306243.4255379695
+            ],
+            "scorePercentiles" : {
+                "0.0" : 295171.83120401466,
+                "50.0" : 301880.27678783657,
+                "90.0" : 308932.05159429886,
+                "95.0" : 309107.54789509845,
+                "99.0" : 309116.2000800531,
+                "99.9" : 309116.2000800531,
+                "99.99" : 309116.2000800531,
+                "99.999" : 309116.2000800531,
+                "99.9999" : 309116.2000800531,
+                "100.0" : 309116.2000800531
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    299056.1209641579,
+                    299072.9198424913,
+                    301105.6273240032,
+                    300544.54859162064,
+                    295171.83120401466,
+                    299442.7486062896,
+                    303610.6308795627,
+                    303892.7849193848,
+                    303939.7238080566,
+                    303520.7792480766
+                ],
+                [
+                    301832.48672988685,
+                    300496.8566249235,
+                    301928.06684578623,
+                    299929.74156202585,
+                    296611.9787389327,
+                    308943.1563809594,
+                    309116.2000800531,
+                    307623.6865311275,
+                    308832.1085143542,
+                    308102.6814804933
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.RespondFutureBenchmark.pollMiss",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "inflight" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 1.0287711148476665E8,
+            "scoreError" : 1.865251418942352E7,
+            "scoreConfidence" : [
+                8.422459729534313E7,
+                1.2152962567419016E8
+            ],
+            "scorePercentiles" : {
+                "0.0" : 7.356158387459294E7,
+                "50.0" : 1.0780046007905936E8,
+                "90.0" : 1.2376015978207442E8,
+                "95.0" : 1.2391445099277152E8,
+                "99.0" : 1.2392215458373113E8,
+                "99.9" : 1.2392215458373113E8,
+                "99.99" : 1.2392215458373113E8,
+                "99.999" : 1.2392215458373113E8,
+                "99.9999" : 1.2392215458373113E8,
+                "100.0" : 1.2392215458373113E8
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    7.474859266957644E7,
+                    8.42366127296227E7,
+                    7.356158387459294E7,
+                    8.31161523350125E7,
+                    7.405646607162155E7,
+                    9.379415724488063E7,
+                    8.424730039526373E7,
+                    9.344977526901267E7,
+                    7.616335576706389E7,
+                    8.868319697247835E7
+                ],
+                [
+                    1.2322398660729451E8,
+                    1.236888529398928E8,
+                    1.2340815143874449E8,
+                    1.2392215458373113E8,
+                    1.2376808276453905E8,
+                    1.2362434995250677E8,
+                    1.2300749708811562E8,
+                    1.2180676291323811E8,
+                    1.2206748882270838E8,
+                    1.2296770925543655E8
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.RespondFutureBenchmark.pollMiss",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "inflight" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 1.0762884326216128E8,
+            "scoreError" : 532652.5518793636,
+            "scoreConfidence" : [
+                1.0709619071028192E8,
+                1.0816149581404065E8
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.060876863228923E8,
+                "50.0" : 1.0788335753698546E8,
+                "90.0" : 1.0822724402732761E8,
+                "95.0" : 1.0843720913938145E8,
+                "99.0" : 1.0844812976083836E8,
+                "99.9" : 1.0844812976083836E8,
+                "99.99" : 1.0844812976083836E8,
+                "99.999" : 1.0844812976083836E8,
+                "99.9999" : 1.0844812976083836E8,
+                "100.0" : 1.0844812976083836E8
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1.076415148570678E8,
+                    1.070867971889627E8,
+                    1.0680977834302379E8,
+                    1.079632186157201E8,
+                    1.0820498428797315E8,
+                    1.0713185284057215E8,
+                    1.0703699239969997E8,
+                    1.060876863228923E8,
+                    1.0768409883033048E8,
+                    1.0707693637007648E8
+                ],
+                [
+                    1.0844812976083836E8,
+                    1.0707611639446767E8,
+                    1.0810889679867648E8,
+                    1.0811373424355508E8,
+                    1.0786868727178483E8,
+                    1.080794202261288E8,
+                    1.0822971733170033E8,
+                    1.0812807530284011E8,
+                    1.0790220005472925E8,
+                    1.0789802780218609E8
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.RespondFutureBenchmark.putAndPoll",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "inflight" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 1.8506123993204817E7,
+            "scoreError" : 96980.509735256,
+            "scoreConfidence" : [
+                1.840914348346956E7,
+                1.8603104502940074E7
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.8169254257782653E7,
+                "50.0" : 1.8531148133510932E7,
+                "90.0" : 1.8630854674650505E7,
+                "95.0" : 1.8633845973140735E7,
+                "99.0" : 1.8633914834638733E7,
+                "99.9" : 1.8633914834638733E7,
+                "99.99" : 1.8633914834638733E7,
+                "99.999" : 1.8633914834638733E7,
+                "99.9999" : 1.8633914834638733E7,
+                "100.0" : 1.8633914834638733E7
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1.8565773056555483E7,
+                    1.8381453924668375E7,
+                    1.8421521017886885E7,
+                    1.844106926573541E7,
+                    1.8424821663397763E7,
+                    1.8532302345774043E7,
+                    1.8509721458682757E7,
+                    1.861570830439593E7,
+                    1.8520289117702324E7,
+                    1.8566387356494475E7
+                ],
+                [
+                    1.8544818671935003E7,
+                    1.863253760467879E7,
+                    1.8633914834638733E7,
+                    1.8169254257782653E7,
+                    1.8590801927194335E7,
+                    1.856729510261832E7,
+                    1.837243164247273E7,
+                    1.858753220190805E7,
+                    1.8514852188326444E7,
+                    1.852999392124782E7
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tny.game.benchmark.net.routine.RespondFutureBenchmark.putAndPoll",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Djava.io.tmpdir=/home/runner/work/tny-framework/tny-framework/tny-benchmark/build/tmp/jmh",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 5,
+        "warmupTime" : "500 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 10,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "inflight" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 1.7562798115885355E7,
+            "scoreError" : 82857.68633041342,
+            "scoreConfidence" : [
+                1.7479940429554943E7,
+                1.7645655802215766E7
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.7399649129240386E7,
+                "50.0" : 1.7575136453468952E7,
+                "90.0" : 1.7686079837098833E7,
+                "95.0" : 1.776170218930149E7,
+                "99.0" : 1.776558611069446E7,
+                "99.9" : 1.776558611069446E7,
+                "99.99" : 1.776558611069446E7,
+                "99.999" : 1.776558611069446E7,
+                "99.9999" : 1.776558611069446E7,
+                "100.0" : 1.776558611069446E7
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    1.7481166316640653E7,
+                    1.7460220438074917E7,
+                    1.744830868428098E7,
+                    1.7580154872493442E7,
+                    1.7509094242637638E7,
+                    1.7613607374964204E7,
+                    1.74989473604565E7,
+                    1.7399649129240386E7,
+                    1.753678258914711E7,
+                    1.7570118034444463E7
+                ],
+                [
+                    1.7687907682835087E7,
+                    1.7473879819121253E7,
+                    1.7653414291835018E7,
+                    1.745954029248654E7,
+                    1.761436559130599E7,
+                    1.776558611069446E7,
+                    1.758749298530086E7,
+                    1.766962922547255E7,
+                    1.762105335112784E7,
+                    1.7625043925147194E7
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
